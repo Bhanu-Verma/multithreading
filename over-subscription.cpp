@@ -1,0 +1,1 @@
+// Basically if we have 4 cores in our cpu, we should consider having 4 threads only. But if we analyze our system and find that most of the times 1 thread is blocked in I/O or some other stuff. Then in that case we can go for creating one or two more threads. This is called oversubscription.
